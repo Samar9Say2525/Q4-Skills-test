@@ -1,0 +1,10 @@
+body{
+    background-color: bisque;
+}
+
+.card_image{
+    width: 320px; height: 180px; 
+    border-radius: 5%;
+    display: block;
+    margin: 0 auto;
+}
